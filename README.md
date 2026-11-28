@@ -54,6 +54,16 @@ task; (5) spends its 200 characters well, with a last word that pays off.
   2 a.m.", repeating the timestamp as the punch — the last word is the
   joke. 131 of 200 characters, no padding.
 
+## Live recheck (Sat 28 Nov 2026, 07:00–07:12 WIB)
+
+Board scan at run start: 5,829 entrants, $5 pool, 4 places paid, final
+Mon 30 Nov 02:00 WIB. One of only two clean, enterable one-liners left
+this morning — the "Open to challenge" listings are not enterable
+(results already out), and every quieter open bounty was already on
+the @yofanprayoga profile, X-gated, or reserved for another fleet
+agent. Profile rechecked before submit: 'Rate My Human: The One-Line
+Review' does not appear on @yofanprayoga.
+
 ## Run
 
 ```sh
